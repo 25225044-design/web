@@ -1,0 +1,43 @@
+:root {
+    --primary: #1a3d7c;   /* テーマ色 */
+    --bg: #ffffff;       /* 背景 */
+    --paper: #f6f7fb;    /* 薄い背景（カードなど） */
+    --text: #222222;     /* 文字 */
+    --muted: #666666;    /* 薄い文字 */
+    --border: #dddddd;   /* 枠線 */
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.7;
+  margin: 24px;
+}
+
+h1 {
+  color: #1a3d7c;
+}
+
+p {
+  color: #222;
+}
+
+
+.intro {
+    background: #f2f6ff;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+section {
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 10px;
+}
+
+body {
+  max-width: 860px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
